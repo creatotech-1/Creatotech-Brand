@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Birthday Party Planning Sheet 🎉</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink:#ff6fb5; --pink-soft:#ffe1ef;
+    --yellow:#ffc93c; --yellow-soft:#fff4d1;
+    --teal:#2ec4b6; --teal-soft:#dcf7f4;
+    --purple:#9b5de5; --purple-soft:#f0e6fb;
+    --blue:#4d9de0; --blue-soft:#e3f0fc;
+    --orange:#ff8c42; --orange-soft:#ffe9d9;
+    --ink:#3a2e3f; --ink-soft:#6b5d72;
+    --card:#ffffff; --bg:#fff9f0;
+    --radius:22px;
+    --shadow:0 6px 0 rgba(58,46,63,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Nunito',sans-serif;color:var(--ink);background:var(--bg);
+    background-image:radial-gradient(rgba(255,111,181,.10) 2.5px,transparent 2.5px),
+                     radial-gradient(rgba(46,196,182,.10) 2.5px,transparent 2.5px);
+    background-size:44px 44px;background-position:0 0,22px 22px;
+    line-height:1.5;padding-bottom:60px;
+  }
+  h1,h2,h3{font-family:'Baloo 2',cursive}
+
+  /* ===== Header ===== */
+  header{
+    text-align:center;padding:44px 20px 30px;
+    background:linear-gradient(120deg,var(--pink) 0%,var(--orange) 30%,var(--yellow) 55%,var(--teal) 80%,var(--blue) 100%);
+    color:#fff;position:relative;overflow:hidden;
+  }
+  header::after{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.25) 3px,transparent 3px);
+    background-size:34px 34px;pointer-events:none;
+  }
+  header h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;text-shadow:0 3px 0 rgba(0,0,0,.15);position:relative;z-index:1}
+  header p{font-size:1.15rem;font-weight:700;margin-top:6px;position:relative;z-index:1;text-shadow:0 2px 0 rgba(0,0,0,.12)}
+  .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px;position:relative;z-index:1}
+  .badge{
+    background:rgba(255,255,255,.92);color:var(--ink);border-radius:999px;
+    padding:8px 18px;font-weight:800;font-size:.95rem;box-shadow:var(--shadow);
+  }
+
+  main{max-width:1060px;margin:0 auto;padding:0 18px}
+
+  /* ===== Section cards ===== */
+  section{
+    background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+    margin-top:28px;overflow:hidden;border:3px solid transparent;
+  }
+  .sec-head{display:flex;align-items:center;gap:14px;padding:18px 22px;color:#fff}
+  .sec-head .emoji{font-size:1.9rem;filter:drop-shadow(0 2px 0 rgba(0,0,0,.15))}
+  .sec-head h2{font-size:1.5rem;font-weight:800;text-shadow:0 2px 0 rgba(0,0,0,.15)}
+  .sec-head .count{margin-left:auto;background:rgba(255,255,255,.92);border-radius:999px;padding:4px 14px;font-weight:900;font-size:.95rem}
+  .sec-body{padding:20px 22px 24px}
+
+  .c-pink .sec-head{background:linear-gradient(90deg,var(--pink),#ff9ccb)}
+  .c-yellow .sec-head{background:linear-gradient(90deg,#f5b301,var(--yellow))}
+  .c-teal .sec-head{background:linear-gradient(90deg,#1fa99c,var(--teal))}
+  .c-purple .sec-head{background:linear-gradient(90deg,#8442d6,var(--purple))}
+  .c-blue .sec-head{background:linear-gradient(90deg,#3a86cf,var(--blue))}
+  .c-orange .sec-head{background:linear-gradient(90deg,#f0742a,var(--orange))}
+
+  /* ===== Checklist ===== */
+  ul.checklist{list-style:none}
+  ul.checklist li{
+    display:flex;align-items:flex-start;gap:12px;padding:10px 12px;border-radius:14px;
+    margin-bottom:6px;transition:background .15s;
+  }
+  ul.checklist li:hover{background:#faf5ff}
+  ul.checklist input[type=checkbox]{
+    appearance:none;width:26px;height:26px;min-width:26px;border-radius:8px;cursor:pointer;
+    border:3px solid var(--chk,#999);margin-top:2px;position:relative;background:#fff;transition:all .15s;
+  }
+  ul.checklist input[type=checkbox]:checked{background:var(--chk,#999);border-color:var(--chk,#999)}
+  ul.checklist input[type=checkbox]:checked::after{
+    content:"✓";color:#fff;font-weight:900;font-size:1rem;position:absolute;inset:0;
+    display:flex;align-items:center;justify-content:center;
+  }
+  ul.checklist label{cursor:pointer;font-weight:700;font-size:1.02rem;flex:1}
+  ul.checklist input[type=checkbox]:checked + label{color:var(--ink-soft);text-decoration:line-through;text-decoration-thickness:2px}
+  .hint{font-size:.85rem;color:var(--ink-soft);font-weight:600;display:block}
+  .chk-pink input[type=checkbox]{--chk:var(--pink)}
+  .chk-yellow input[type=checkbox]{--chk:#f5b301}
+  .chk-teal input[type=checkbox]{--chk:var(--teal)}
+  .chk-purple input[type=checkbox]{--chk:var(--purple)}
+  .chk-blue input[type=checkbox]{--chk:var(--blue)}
+  .chk-orange input[type=checkbox]{--chk:var(--orange)}
+
+  /* ===== Theme picker ===== */
+  .themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+  .theme{
+    border-radius:18px;padding:18px 12px;text-align:center;cursor:pointer;border:3px dashed #e5dced;
+    background:#fff;transition:transform .12s,border-color .12s;user-select:none;
+  }
+  .theme:hover{transform:translateY(-3px)}
+  .theme.picked{border:3px solid var(--purple);background:var(--purple-soft)}
+  .theme .t-emoji{font-size:2.2rem;display:block;margin-bottom:6px}
+  .theme .t-name{font-family:'Baloo 2',cursive;font-weight:800;font-size:1.05rem}
+  .theme .t-colors{display:flex;gap:5px;justify-content:center;margin-top:8px}
+  .theme .dot{width:14px;height:14px;border-radius:50%}
+
+  /* ===== Countdown ===== */
+  .countdown-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+  .count-card{border-radius:18px;padding:16px;border:3px solid #f0e8f5;background:#fffdf9}
+  .count-card h3{font-size:1.1rem;font-weight:800;display:flex;align-items:center;gap:8px}
+  .count-card .when{font-weight:800;color:var(--purple);font-size:1.05rem;margin:6px 0 4px}
+  .count-card ul{list-style:none;margin-top:6px}
+  .count-card li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-top:2px dotted #eee0f2;font-weight:700;font-size:.97rem}
+  .count-card li:first-child{border-top:none}
+  .count-card input[type=checkbox]{appearance:none;width:22px;height:22px;min-width:22px;border-radius:7px;border:3px solid var(--purple);cursor:pointer;position:relative;margin-top:1px;background:#fff}
+  .count-card input[type=checkbox]:checked{background:var(--purple)}
+  .count-card input[type=checkbox]:checked::after{content:"✓";color:#fff;font-weight:900;font-size:.85rem;position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .count-card input[type=checkbox]:checked + span{text-decoration:line-through;color:var(--ink-soft)}
+
+  /* ===== Guest list ===== */
+  .guest-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+  .guest-tools input[type=text]{
+    flex:1;min-width:200px;padding:12px 16px;border-radius:999px;border:3px solid var(--blue);
+    font-family:'Nunito',sans-serif;font-weight:700;font-size:1rem;outline:none;
+  }
+  .btn{
+    border:none;border-radius:999px;padding:12px 22px;font-family:'Baloo 2',cursive;font-weight:800;
+    font-size:1rem;cursor:pointer;color:#fff;box-shadow:var(--shadow);transition:transform .1s;
+  }
+  .btn:active{transform:translateY(2px);box-shadow:none}
+  .btn-blue{background:var(--blue)} .btn-pink{background:var(--pink)} .btn-teal{background:var(--teal)}
+  .btn-purple{background:var(--purple)} .btn-orange{background:var(--orange)}
+  table.guests{width:100%;border-collapse:collapse;margin-top:8px}
+  table.guests th{
+    font-family:'Baloo 2',cursive;font-size:.95rem;text-align:left;padding:8px 10px;color:var(--ink-soft);
+    border-bottom:3px solid var(--blue-soft);
+  }
+  table.guests td{padding:9px 10px;border-bottom:2px dotted #eee;font-weight:700}
+  table.guests tr.done td{color:var(--ink-soft);text-decoration:line-through}
+  .rsvp{appearance:none;width:22px;height:22px;border-radius:50%;border:3px solid var(--blue);cursor:pointer;position:relative;background:#fff}
+  .rsvp:checked{background:var(--teal);border-color:var(--teal)}
+  .rsvp:checked::after{content:"✓";color:#fff;font-weight:900;font-size:.8rem;position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .del{background:none;border:none;color:#d66;font-weight:900;font-size:1.1rem;cursor:pointer;padding:4px 8px;border-radius:8px}
+  .del:hover{background:#ffe9e9}
+
+  /* ===== Budget ===== */
+  .budget-wrap{display:grid;grid-template-columns:1fr 260px;gap:20px}
+  @media(max-width:720px){.budget-wrap{grid-template-columns:1fr}}
+  .budget-total{
+    background:linear-gradient(135deg,var(--yellow),var(--orange));border-radius:18px;padding:20px;
+    text-align:center;color:#fff;height:fit-content;
+  }
+  .budget-total .label{font-weight:800;font-size:.95rem;text-transform:uppercase;letter-spacing:.06em;text-shadow:0 1px 0 rgba(0,0,0,.15)}
+  .budget-total .amount{font-family:'Baloo 2',cursive;font-size:2.6rem;font-weight:800;text-shadow:0 3px 0 rgba(0,0,0,.15)}
+  .budget-total .sub{font-weight:700;font-size:.9rem;margin-top:4px;text-shadow:0 1px 0 rgba(0,0,0,.12)}
+
+  /* ===== Agenda ===== */
+  .agenda{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+  .slot{border-radius:16px;padding:14px 16px;border-left:8px solid;background:#fffdf9;font-weight:700}
+  .slot .time{font-family:'Baloo 2',cursive;font-weight:800;font-size:1.05rem;display:block}
+  .slot .what{color:var(--ink-soft);font-size:.95rem}
+
+  /* ===== Notes ===== */
+  textarea{
+    width:100%;min-height:120px;border-radius:16px;border:3px dashed var(--pink);padding:14px;
+    font-family:'Nunito',sans-serif;font-weight:700;font-size:1rem;resize:vertical;outline:none;background:#fffafc;
+  }
+
+  /* ===== Print ===== */
+  .print-bar{position:sticky;bottom:0;background:rgba(255,249,240,.95);backdrop-filter:blur(6px);padding:14px 18px;display:flex;gap:12px;justify-content:center;border-top:3px dashed #ead9ef;z-index:5}
+  @media print{
+    body{background:#fff}
+    .print-bar,.guest-tools{display:none}
+    section{box-shadow:none;border:2px solid #ddd;break-inside:avoid}
+    header{background:var(--pink)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+  footer{text-align:center;padding:30px 18px 10px;color:var(--ink-soft);font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎉 My Birthday Party Planning Sheet 🎂</h1>
+  <p>I'm turning <strong>8</strong> — and I'm going to plan it myself!</p>
+  <div class="badges">
+    <span class="badge">🎈 Name: ______________</span>
+    <span class="badge">📅 Party date: ______________</span>
+    <span class="badge">📍 Where: ______________</span>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. THEME -->
+  <section class="c-pink">
+    <div class="sec-head"><span class="emoji">🎨</span><h2>1. Pick My Theme</h2><span class="count">tap one!</span></div>
+    <div class="sec-body">
+      <div class="themes" id="themes">
+        <div class="theme" data-theme="Unicorns & Rainbow"><span class="t-emoji">🦄</span><span class="t-name">Unicorns</span><span class="t-colors"><span class="dot" style="background:#ff6fb5"></span><span class="dot" style="background:#9b5de5"></span><span class="dot" style="background:#4d9de0"></span></span></div>
+        <div class="theme" data-theme="Dinosaurs"><span class="t-emoji">🦖</span><span class="t-name">Dinosaurs</span><span class="t-colors"><span class="dot" style="background:#2ec4b6"></span><span class="dot" style="background:#7cb518"></span><span class="dot" style="background:#ffc93c"></span></span></div>
+        <div class="theme" data-theme="Space & Rockets"><span class="t-emoji">🚀</span><span class="t-name">Space</span><span class="t-colors"><span class="dot" style="background:#3a2e6e"></span><span class="dot" style="background:#4d9de0"></span><span class="dot" style="background:#ffc93c"></span></span></div>
+        <div class="theme" data-theme="Superheroes"><span class="t-emoji">🦸</span><span class="t-name">Superheroes</span><span class="t-colors"><span class="dot" style="background:#e63946"></span><span class="dot" style="background:#4d9de0"></span><span class="dot" style="background:#ffc93c"></span></span></div>
+        <div class="theme" data-theme="Soccer / Sports"><span class="t-emoji">⚽</span><span class="t-name">Sports</span><span class="t-colors"><span class="dot" style="background:#2ec4b6"></span><span class="dot" style="background:#3a86cf"></span><span class="dot" style="background:#7cb518"></span></span></div>
+        <div class="theme" data-theme="Princess & Castle"><span class="t-emoji">🏰</span><span class="t-name">Princess</span><span class="t-colors"><span class="dot" style="background:#ff6fb5"></span><span class="dot" style="background:#9b5de5"></span><span class="dot" style="background:#ffc93c"></span></span></div>
+        <div class="theme" data-theme="Animals & Zoo"><span class="t-emoji">🦁</span><span class="t-name">Animals</span><span class="t-colors"><span class="dot" style="background:#ff8c42"></span><span class="dot" style="background:#7cb518"></span><span class="dot" style="background:#2ec4b6"></span></span></div>
+        <div class="theme" data-theme="Pirates & Treasure"><span class="t-emoji">🏴‍☠️</span><span class="t-name">Pirates</span><span class="t-colors"><span class="dot" style="background:#8b5e34"></span><span class="dot" style="background:#e63946"></span><span class="dot" style="background:#ffc93c"></span></span></div>
+        <div class="theme" data-theme="Mermaids & Ocean"><span class="t-emoji">🧜‍♀️</span><span class="t-name">Ocean</span><span class="t-colors"><span class="dot" style="background:#2ec4b6"></span><span class="dot" style="background:#4d9de0"></span><span class="dot" style="background:#ff6fb5"></span></span></div>
+        <div class="theme" data-theme="My own idea!"><span class="t-emoji">💡</span><span class="t-name">My Idea</span><span class="t-colors"><span class="dot" style="background:#ff6fb5"></span><span class="dot" style="background:#ffc93c"></span><span class="dot" style="background:#2ec4b6"></span></span></div>
+      </div>
+      <p style="margin-top:14px;font-weight:800;color:var(--ink-soft)">My theme: <span id="theme-out" style="color:var(--purple)">tap a theme above 👆</span></p>
+    </div>
+  </section>
+
+  <!-- 2. COUNTDOWN -->
+  <section class="c-yellow">
+    <div class="sec-head"><span class="emoji">📅</span><h2>2. Countdown to Party Day</h2><span class="count" id="count-out">0 done</span></div>
+    <div class="sec-body">
+      <div class="countdown-grid">
+        <div class="count-card">
+          <h3>🗓️ 2 Weeks Before</h3>
+          <ul>
+            <li><input type="checkbox" class="cnt"><span>Pick the date &amp; time</span></li>
+            <li><input type="checkbox" class="cnt"><span>Make the guest list</span></li>
+            <li><input type="checkbox" class="cnt"><span>Send invitations</span></li>
+          </ul>
+        </div>
+        <div class="count-card">
+          <h3>🎁 1 Week Before</h3>
+          <ul>
+            <li><input type="checkbox" class="cnt"><span>Order the cake</span></li>
+            <li><input type="checkbox" class="cnt"><span>Buy decorations</span></li>
+            <li><input type="checkbox" class="cnt"><span>Plan the games</span></li>
+          </ul>
+        </div>
+        <div class="count-card">
+          <h3>🎈 2 Days Before</h3>
+          <ul>
+            <li><input type="checkbox" class="cnt"><span>Buy snacks &amp; drinks</span></li>
+            <li><input type="checkbox" class="cnt"><span>Print / draw party favors</span></li>
+            <li><input type="checkbox" class="cnt"><span>Tell the grown-ups the plan</span></li>
+          </ul>
+        </div>
+        <div class="count-card">
+          <h3>🎂 Party Day!</h3>
+          <ul>
+            <li><input type="checkbox" class="cnt"><span>Set up decorations</span></li>
+            <li><input type="checkbox" class="cnt"><span>Put cake on the table</span></li>
+            <li><input type="checkbox" class="cnt"><span>HAVE THE BEST DAY! 🥳</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FOOD -->
+  <section class="c-orange">
+    <div class="sec-head"><span class="emoji">🍕</span><h2>3. Food &amp; Drinks</h2><span class="count">check as we go</span></div>
+    <div class="sec-body">
+      <ul class="checklist chk-orange">
+        <li><input type="checkbox" id="f1"><label for="f1">Birthday cake 🎂 <span class="hint">Ask a grown-up to help order — pick the flavor I like best!</span></label></li>
+        <li><input type="checkbox" id="f2"><label for="f2">Cups, plates &amp; napkins 🥤 <span class="hint">Match my theme colors if we can!</span></label></li>
+        <li><input type="checkbox" id="f3"><label for="f3">Party food: pizza, fruit, veggies &amp; dip 🍎</label></li>
+        <li><input type="checkbox" id="f4"><label for="f4">Something sweet: cookies, popcorn or pretzels 🍪</label></li>
+        <li><input type="checkbox" id="f5"><label for="f5">Drinks: juice &amp; water — ask about allergies first! 💧</label></li>
+        <li><input type="checkbox" id="f6"><label for="f6">Birthday plate &amp; special napkin for me 👑</label></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. GAMES -->
+  <section class="c-teal">
+    <div class="sec-head"><span class="emoji">🎮</span><h2>4. Games &amp; Fun Stuff</h2><span class="count">pick 3–4 games</span></div>
+    <div class="sec-body">
+      <ul class="checklist chk-teal">
+        <li><input type="checkbox" id="g1"><label for="g1">Musical chairs 🎵</label></li>
+        <li><input type="checkbox" id="g2"><label for="g2">Pin the tail / pin the thing on it 📌</label></li>
+        <li><input type="checkbox" id="g3"><label for="g3">Scavenger hunt around the house or yard 🗺️</label></li>
+        <li><input type="checkbox" id="g4"><label for="g4">Freeze dance 💃</label></li>
+        <li><input type="checkbox" id="g5"><label for="g5">Obstacle course / three-legged race 🏁</label></li>
+        <li><input type="checkbox" id="g6"><label for="g6">Face painting or temporary tattoos 🎨</label></li>
+        <li><input type="checkbox" id="g7"><label for="g7">Craft table: decorate cookies, bracelets, or masks ✂️</label></li>
+        <li><input type="checkbox" id="g8"><label for="g8">Movie &amp; popcorn corner (quiet time) 🎬</label></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. GUESTS -->
+  <section class="c-blue">
+    <div class="sec-head"><span class="emoji">👯</span><h2>5. My Guest List</h2><span class="count" id="guest-count">0 friends</span></div>
+    <div class="sec-body">
+      <div class="guest-tools">
+        <input type="text" id="guest-input" placeholder="Type a friend's name…" maxlength="40">
+        <button class="btn btn-blue" id="guest-add">➕ Add friend</button>
+        <button class="btn btn-teal" id="guest-clear">🧹 Clear list</button>
+      </div>
+      <table class="guests">
+        <thead><tr><th style="width:40px"></th><th>Friend's name</th><th style="width:110px">Invited? 📩</th><th style="width:110px">Coming? 🎉</th><th style="width:50px"></th></tr></thead>
+        <tbody id="guest-body"></tbody>
+      </table>
+      <p style="margin-top:12px;font-weight:800;color:var(--ink-soft)">Tip: ask a grown-up to text the other parents the date, time and place!</p>
+    </div>
+  </section>
+
+  <!-- 6. BUDGET -->
+  <section class="c-purple">
+    <div class="sec-head"><span class="emoji">💰</span><h2>6. Money Plan</h2><span class="count">add it up!</span></div>
+    <div class="sec-body">
+      <div class="budget-wrap">
+        <table class="guests" id="budget-table">
+          <thead><tr><th>Thing we need</th><th style="width:130px">Cost ($)</th><th style="width:60px"></th></tr></thead>
+          <tbody>
+            <tr><td><input type="text" class="b-item" value="Cake" style="border:none;font:inherit;font-weight:700;width:100%;outline:none"></td><td><input type="number" class="b-cost" min="0" style="width:100%;border:2px solid #ead9ef;border-radius:10px;padding:6px;font:inherit;font-weight:700"></td><td><button class="del">✕</button></td></tr>
+            <tr><td><input type="text" class="b-item" value="Decorations" style="border:none;font:inherit;font-weight:700;width:100%;outline:none"></td><td><input type="number" class="b-cost" min="0" style="width:100%;border:2px solid #ead9ef;border-radius:10px;padding:6px;font:inherit;font-weight:700"></td><td><button class="del">✕</button></td></tr>
+            <tr><td><input type="text" class="b-item" value="Food &amp; drinks" style="border:none;font:inherit;font-weight:700;width:100%;outline:none"></td><td><input type="number" class="b-cost" min="0" style="width:100%;border:2px solid #ead9ef;border-radius:10px;padding:6px;font:inherit;font-weight:700"></td><td><button class="del">✕</button></td></tr>
+            <tr><td><input type="text" class="b-item" value="Party favors" style="border:none;font:inherit;font-weight:700;width:100%;outline:none"></td><td><input type="number" class="b-cost" min="0" style="width:100%;border:2px solid #ead9ef;border-radius:10px;padding:6px;font:inherit;font-weight:700"></td><td><button class="del">✕</button></td></tr>
+            <tr><td><input type="text" class="b-item" placeholder="Add something…" style="border:none;font:inherit;font-weight:700;width:100%;outline:none"></td><td><input type="number" class="b-cost" min="0" style="width:100%;border:2px solid #ead9ef;border-radius:10px;padding:6px;font:inherit;font-weight:700"></td><td><button class="del">✕</button></td></tr>
+          </tbody>
+        </table>
+        <div class="budget-total">
+          <div class="label">Total so far</div>
+          <div class="amount" id="budget-total">$0</div>
+          <div class="sub">Ask a grown-up about our party budget first! 💪</div>
+          <button class="btn btn-pink" id="budget-add" style="margin-top:14px">➕ Add a row</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. AGENDA -->
+  <section class="c-pink">
+    <div class="sec-head"><span class="emoji">⏰</span><h2>7. Party Day Plan</h2><span class="count">fill in the times</span></div>
+    <div class="sec-body">
+      <div class="agenda">
+        <div class="slot" style="border-color:var(--pink)"><span class="time">_____ : _____</span><span class="what">Guests arrive — welcome game!</span></div>
+        <div class="slot" style="border-color:var(--yellow)"><span class="time">_____ : _____</span><span class="what">Games round 1</span></div>
+        <div class="slot" style="border-color:var(--teal)"><span class="time">_____ : _____</span><span class="what">Snack time 🍎</span></div>
+        <div class="slot" style="border-color:var(--purple)"><span class="time">_____ : _____</span><span class="what">Cake &amp; candles 🎂</span></div>
+        <div class="slot" style="border-color:var(--blue)"><span class="time">_____ : _____</span><span class="what">Open presents (if we do!)</span></div>
+        <div class="slot" style="border-color:var(--orange)"><span class="time">_____ : _____</span><span class="what">Favors go home — thank-you hugs! 💛</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. NOTES -->
+  <section class="c-teal">
+    <div class="sec-head"><span class="emoji">✏️</span><h2>8. My Big Ideas &amp; Notes</h2></div>
+    <div class="sec-body">
+      <textarea id="notes" placeholder="Draw me a picture, write my ideas, or note anything important here…"></textarea>
+    </div>
+  </section>
+
+</main>
+
+<div class="print-bar">
+  <button class="btn btn-purple" onclick="window.print()">🖨️ Print / Save as PDF</button>
+  <button class="btn btn-orange" id="reset-all">🔄 Start Over</button>
+</div>
+
+<footer>Made with ❤️ by the CDO of Creatotech® — happy 8th birthday! 🎈</footer>
+
+<script>
+// ===== Theme picker =====
+const themeOut = document.getElementById('theme-out');
+document.querySelectorAll('.theme').forEach(t=>{
+  t.addEventListener('click',()=>{
+    document.querySelectorAll('.theme').forEach(x=>x.classList.remove('picked'));
+    t.classList.add('picked');
+    themeOut.textContent = t.dataset.theme;
+  });
+});
+
+// ===== Countdown counter =====
+const cntBoxes = document.querySelectorAll('.cnt');
+const cntOut = document.getElementById('count-out');
+function updateCount(){
+  const done = [...cntBoxes].filter(b=>b.checked).length;
+  cntOut.textContent = done + ' / ' + cntBoxes.length + ' done';
+}
+cntBoxes.forEach(b=>b.addEventListener('change',updateCount));
+updateCount();
+
+// ===== Guest list =====
+const guestInput = document.getElementById('guest-input');
+const guestBody = document.getElementById('guest-body');
+const guestCount = document.getElementById('guest-count');
+function renderGuests(){
+  const names = [...guestBody.querySelectorAll('tr')].length;
+  guestCount.textContent = names + (names===1?' friend':' friends');
+}
+function addGuest(name){
+  name = name.trim(); if(!name) return;
+  const tr = document.createElement('tr');
+  tr.innerHTML = '<td><input type="checkbox" class="rsvp invited"></td><td class="g-name"></td><td>📩</td><td>🎉</td><td><button class="del" title="Remove">✕</button></td>';
+  tr.querySelector('.g-name').textContent = name;
+  tr.querySelector('.del').addEventListener('click',()=>{tr.remove();renderGuests();saveGuests();});
+  guestBody.appendChild(tr);
+  renderGuests(); saveGuests();
+}
+document.getElementById('guest-add').addEventListener('click',()=>{addGuest(guestInput.value);guestInput.value='';guestInput.focus();});
+guestInput.addEventListener('keydown',e=>{if(e.key==='Enter'){addGuest(guestInput.value);guestInput.value='';}});
+document.getElementById('guest-clear').addEventListener('click',()=>{
+  if(confirm('Clear the whole guest list?')){guestBody.innerHTML='';renderGuests();saveGuests();}
+});
+function saveGuests(){
+  try{localStorage.setItem('bd-guests',JSON.stringify([...guestBody.querySelectorAll('.g-name')].map(n=>n.textContent)));}catch(e){}
+}
+function loadGuests(){
+  try{
+    const saved = JSON.parse(localStorage.getItem('bd-guests')||'[]');
+    saved.forEach(n=>addGuest(n));
+  }catch(e){}
+}
+loadGuests();
+
+// ===== Budget =====
+const budgetTable = document.getElementById('budget-table');
+function updateBudget(){
+  let total = 0;
+  budgetTable.querySelectorAll('.b-cost').forEach(i=>{total += parseFloat(i.value)||0;});
+  document.getElementById('budget-total').textContent = '$' + (Math.round(total*100)/100).toLocaleString();
+}
+budgetTable.addEventListener('input',updateBudget);
+budgetTable.addEventListener('click',e=>{
+  if(e.target.classList.contains('del')){
+    const tr = e.target.closest('tr');
+    if(budgetTable.querySelectorAll('tr').length>1){tr.remove();updateBudget();}
+  }
+});
+document.getElementById('budget-add').addEventListener('click',()=>{
+  const tr = document.createElement('tr');
+  tr.innerHTML = '<td><input type="text" class="b-item" placeholder="Add something…" style="border:none;font:inherit;font-weight:700;width:100%;outline:none"></td><td><input type="number" class="b-cost" min="0" style="width:100%;border:2px solid #ead9ef;border-radius:10px;padding:6px;font:inherit;font-weight:700"></td><td><button class="del">✕</button></td>';
+  budgetTable.appendChild(tr);
+});
+updateBudget();
+
+// ===== Reset =====
+document.getElementById('reset-all').addEventListener('click',()=>{
+  if(confirm('Start the whole sheet over? All checks will be cleared.')){
+    localStorage.removeItem('bd-guests');
+    location.reload();
+  }
+});
+</script>
+</body>
+</html>
