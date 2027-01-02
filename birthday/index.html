@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Birthday Party Planning Sheet 🎉</title>
+<title>My Birthday Party Planner</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -17,50 +17,50 @@
     --orange:#ff8c42; --orange-soft:#ffe9d9;
     --ink:#3a2e3f; --ink-soft:#6b5d72;
     --card:#ffffff; --bg:#fff9f0;
-    --radius:22px;
-    --shadow:0 6px 0 rgba(58,46,63,.12);
+    --radius:14pt;
+    --shadow:0 3pt 0 rgba(58,46,63,.12);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{
     font-family:'Nunito',sans-serif;color:var(--ink);background:var(--bg);
-    background-image:radial-gradient(rgba(255,111,181,.10) 2.5px,transparent 2.5px),
-                     radial-gradient(rgba(46,196,182,.10) 2.5px,transparent 2.5px);
-    background-size:44px 44px;background-position:0 0,22px 22px;
-    line-height:1.5;padding-bottom:60px;
+    background-image:radial-gradient(rgba(255,111,181,.08) 2px,transparent 2px),
+                     radial-gradient(rgba(46,196,182,.08) 2px,transparent 2px);
+    background-size:32pt 32pt;background-position:0 0,16pt 16pt;
+    line-height:1.3;padding:0;
   }
   h1,h2,h3{font-family:'Baloo 2',cursive}
 
   /* ===== Header ===== */
   header{
-    text-align:center;padding:44px 20px 30px;
-    background:linear-gradient(120deg,var(--pink) 0%,var(--orange) 30%,var(--yellow) 55%,var(--teal) 80%,var(--blue) 100%);
+    text-align:center;padding:8pt 10pt 6pt;
+    background:linear-gradient(120deg,var(--pink) 0%,var(--orange) 25%,var(--yellow) 50%,var(--teal) 75%,var(--blue) 100%);
     color:#fff;position:relative;overflow:hidden;
   }
   header::after{
     content:"";position:absolute;inset:0;
-    background-image:radial-gradient(rgba(255,255,255,.25) 3px,transparent 3px);
-    background-size:34px 34px;pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.2) 2pt,transparent 2pt);
+    background-size:24pt 24pt;pointer-events:none;
   }
-  header h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;text-shadow:0 3px 0 rgba(0,0,0,.15);position:relative;z-index:1}
-  header p{font-size:1.15rem;font-weight:700;margin-top:6px;position:relative;z-index:1;text-shadow:0 2px 0 rgba(0,0,0,.12)}
-  .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px;position:relative;z-index:1}
+  header h1{font-size:20pt;font-weight:800;text-shadow:0 2pt 0 rgba(0,0,0,.15);position:relative;z-index:1}
+  header p{font-size:9pt;font-weight:700;margin-top:2pt;position:relative;z-index:1;text-shadow:0 1pt 0 rgba(0,0,0,.12)}
+  .badges{display:flex;gap:5pt;justify-content:center;flex-wrap:wrap;margin-top:4pt;position:relative;z-index:1}
   .badge{
-    background:rgba(255,255,255,.92);color:var(--ink);border-radius:999px;
-    padding:8px 18px;font-weight:800;font-size:.95rem;box-shadow:var(--shadow);
+    background:rgba(255,255,255,.92);color:var(--ink);border-radius:99pt;
+    padding:2pt 7pt;font-weight:800;font-size:7.5pt;box-shadow:var(--shadow);border:1pt solid #ccc;
   }
 
-  main{max-width:1060px;margin:0 auto;padding:0 18px}
+  main{max-width:none;margin:0;padding:0}
 
   /* ===== Section cards ===== */
   section{
-    background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
-    margin-top:28px;overflow:hidden;border:3px solid transparent;
+    background:var(--card);border-radius:8pt;box-shadow:var(--shadow);
+    margin-top:5pt;overflow:visible;border:1.5pt solid #bbb;
   }
-  .sec-head{display:flex;align-items:center;gap:14px;padding:18px 22px;color:#fff}
-  .sec-head .emoji{font-size:1.9rem;filter:drop-shadow(0 2px 0 rgba(0,0,0,.15))}
-  .sec-head h2{font-size:1.5rem;font-weight:800;text-shadow:0 2px 0 rgba(0,0,0,.15)}
-  .sec-head .count{margin-left:auto;background:rgba(255,255,255,.92);border-radius:999px;padding:4px 14px;font-weight:900;font-size:.95rem}
-  .sec-body{padding:20px 22px 24px}
+  .sec-head{display:flex;align-items:center;gap:6pt;padding:3pt 8pt;color:#fff}
+  .sec-head .emoji{font-size:11pt;filter:drop-shadow(0 1pt 0 rgba(0,0,0,.15))}
+  .sec-head h2{font-size:10.5pt;font-weight:800;text-shadow:0 1pt 0 rgba(0,0,0,.15)}
+  .sec-head .count{margin-left:auto;background:rgba(255,255,255,.92);border-radius:99pt;padding:1pt 6pt;font-weight:900;font-size:7.5pt}
+  .sec-body{padding:4pt 8pt 5pt}
 
   .c-pink .sec-head{background:linear-gradient(90deg,var(--pink),#ff9ccb)}
   .c-yellow .sec-head{background:linear-gradient(90deg,#f5b301,var(--yellow))}
@@ -72,22 +72,21 @@
   /* ===== Checklist ===== */
   ul.checklist{list-style:none}
   ul.checklist li{
-    display:flex;align-items:flex-start;gap:12px;padding:10px 12px;border-radius:14px;
-    margin-bottom:6px;transition:background .15s;
+    display:flex;align-items:flex-start;gap:6pt;padding:1.5pt 4pt;border-radius:3pt;
+    margin-bottom:1pt;
   }
-  ul.checklist li:hover{background:#faf5ff}
   ul.checklist input[type=checkbox]{
-    appearance:none;width:26px;height:26px;min-width:26px;border-radius:8px;cursor:pointer;
-    border:3px solid var(--chk,#999);margin-top:2px;position:relative;background:#fff;transition:all .15s;
+    appearance:none;width:11pt;height:11pt;min-width:11pt;border-radius:3pt;cursor:pointer;
+    border:1.5pt solid var(--chk,#999);margin-top:1pt;position:relative;background:#fff;
   }
   ul.checklist input[type=checkbox]:checked{background:var(--chk,#999);border-color:var(--chk,#999)}
   ul.checklist input[type=checkbox]:checked::after{
-    content:"✓";color:#fff;font-weight:900;font-size:1rem;position:absolute;inset:0;
+    content:"✓";color:#fff;font-weight:900;font-size:7pt;position:absolute;inset:0;
     display:flex;align-items:center;justify-content:center;
   }
-  ul.checklist label{cursor:pointer;font-weight:700;font-size:1.02rem;flex:1}
-  ul.checklist input[type=checkbox]:checked + label{color:var(--ink-soft);text-decoration:line-through;text-decoration-thickness:2px}
-  .hint{font-size:.85rem;color:var(--ink-soft);font-weight:600;display:block}
+  ul.checklist label{cursor:pointer;font-weight:700;font-size:8.5pt;flex:1}
+  ul.checklist input[type=checkbox]:checked + label{color:var(--ink-soft);text-decoration:line-through;text-decoration-thickness:1.5pt}
+  .hint{font-size:7pt;color:var(--ink-soft);font-weight:600;display:block}
   .chk-pink input[type=checkbox]{--chk:var(--pink)}
   .chk-yellow input[type=checkbox]{--chk:#f5b301}
   .chk-teal input[type=checkbox]{--chk:var(--teal)}
@@ -96,96 +95,149 @@
   .chk-orange input[type=checkbox]{--chk:var(--orange)}
 
   /* ===== Theme picker ===== */
-  .themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+  .themes{display:grid;grid-template-columns:repeat(5,1fr);gap:4pt}
   .theme{
-    border-radius:18px;padding:18px 12px;text-align:center;cursor:pointer;border:3px dashed #e5dced;
-    background:#fff;transition:transform .12s,border-color .12s;user-select:none;
+    border-radius:6pt;padding:4pt 3pt;text-align:center;cursor:pointer;border:1.5pt dashed #ccc;
+    background:#fff;user-select:none;
   }
-  .theme:hover{transform:translateY(-3px)}
-  .theme.picked{border:3px solid var(--purple);background:var(--purple-soft)}
-  .theme .t-emoji{font-size:2.2rem;display:block;margin-bottom:6px}
-  .theme .t-name{font-family:'Baloo 2',cursive;font-weight:800;font-size:1.05rem}
-  .theme .t-colors{display:flex;gap:5px;justify-content:center;margin-top:8px}
-  .theme .dot{width:14px;height:14px;border-radius:50%}
+  .theme:hover{transform:translateY(-1pt)}
+  .theme.picked{border:1.5pt solid var(--purple);background:var(--purple-soft);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .theme .t-emoji{font-size:11pt;display:block;margin-bottom:1pt}
+  .theme .t-name{font-family:'Baloo 2',cursive;font-weight:800;font-size:8pt}
+  .theme .t-colors{display:flex;gap:3pt;justify-content:center;margin-top:2pt}
+  .theme .dot{width:7pt;height:7pt;border-radius:50%}
 
   /* ===== Countdown ===== */
-  .countdown-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-  .count-card{border-radius:18px;padding:16px;border:3px solid #f0e8f5;background:#fffdf9}
-  .count-card h3{font-size:1.1rem;font-weight:800;display:flex;align-items:center;gap:8px}
-  .count-card .when{font-weight:800;color:var(--purple);font-size:1.05rem;margin:6px 0 4px}
-  .count-card ul{list-style:none;margin-top:6px}
-  .count-card li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-top:2px dotted #eee0f2;font-weight:700;font-size:.97rem}
+  .countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:4pt}
+  .count-card{border-radius:5pt;padding:4pt 6pt;border:1pt solid #ddd;background:#fffdf9}
+  .count-card h3{font-size:8.5pt;font-weight:800;display:flex;align-items:center;gap:4pt}
+  .count-card ul{list-style:none;margin-top:2pt}
+  .count-card li{display:flex;gap:5pt;align-items:flex-start;padding:1.5pt 0;border-top:1pt dotted #eee0f2;font-weight:700;font-size:7.5pt}
   .count-card li:first-child{border-top:none}
-  .count-card input[type=checkbox]{appearance:none;width:22px;height:22px;min-width:22px;border-radius:7px;border:3px solid var(--purple);cursor:pointer;position:relative;margin-top:1px;background:#fff}
+  .count-card input[type=checkbox]{appearance:none;width:9pt;height:9pt;min-width:9pt;border-radius:2pt;border:1.5pt solid var(--purple);cursor:pointer;position:relative;margin-top:1pt;background:#fff}
   .count-card input[type=checkbox]:checked{background:var(--purple)}
-  .count-card input[type=checkbox]:checked::after{content:"✓";color:#fff;font-weight:900;font-size:.85rem;position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .count-card input[type=checkbox]:checked::after{content:"✓";color:#fff;font-weight:900;font-size:6pt;position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
   .count-card input[type=checkbox]:checked + span{text-decoration:line-through;color:var(--ink-soft)}
 
   /* ===== Guest list ===== */
-  .guest-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+  .guest-tools{display:flex;gap:5pt;flex-wrap:wrap;margin-bottom:4pt}
   .guest-tools input[type=text]{
-    flex:1;min-width:200px;padding:12px 16px;border-radius:999px;border:3px solid var(--blue);
-    font-family:'Nunito',sans-serif;font-weight:700;font-size:1rem;outline:none;
+    flex:1;min-width:120pt;padding:3pt 8pt;border-radius:99pt;border:1.5pt solid var(--blue);
+    font-family:'Nunito',sans-serif;font-weight:700;font-size:8pt;outline:none;
   }
   .btn{
-    border:none;border-radius:999px;padding:12px 22px;font-family:'Baloo 2',cursive;font-weight:800;
-    font-size:1rem;cursor:pointer;color:#fff;box-shadow:var(--shadow);transition:transform .1s;
+    border:none;border-radius:99pt;padding:3pt 10pt;font-family:'Baloo 2',cursive;font-weight:800;
+    font-size:8pt;cursor:pointer;color:#fff;box-shadow:var(--shadow);
   }
-  .btn:active{transform:translateY(2px);box-shadow:none}
   .btn-blue{background:var(--blue)} .btn-pink{background:var(--pink)} .btn-teal{background:var(--teal)}
   .btn-purple{background:var(--purple)} .btn-orange{background:var(--orange)}
-  table.guests{width:100%;border-collapse:collapse;margin-top:8px}
+  table.guests{width:100%;border-collapse:collapse;margin-top:2pt}
   table.guests th{
-    font-family:'Baloo 2',cursive;font-size:.95rem;text-align:left;padding:8px 10px;color:var(--ink-soft);
-    border-bottom:3px solid var(--blue-soft);
+    font-family:'Baloo 2',cursive;font-size:7.5pt;text-align:left;padding:2pt 4pt;color:var(--ink-soft);
+    border-bottom:1.5pt solid var(--blue-soft);
   }
-  table.guests td{padding:9px 10px;border-bottom:2px dotted #eee;font-weight:700}
-  table.guests tr.done td{color:var(--ink-soft);text-decoration:line-through}
-  .rsvp{appearance:none;width:22px;height:22px;border-radius:50%;border:3px solid var(--blue);cursor:pointer;position:relative;background:#fff}
+  table.guests td{padding:2pt 4pt;border-bottom:1pt dotted #eee;font-weight:700;font-size:8pt}
+  .rsvp{appearance:none;width:9pt;height:9pt;border-radius:50%;border:1.5pt solid var(--blue);cursor:pointer;position:relative;background:#fff}
   .rsvp:checked{background:var(--teal);border-color:var(--teal)}
-  .rsvp:checked::after{content:"✓";color:#fff;font-weight:900;font-size:.8rem;position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-  .del{background:none;border:none;color:#d66;font-weight:900;font-size:1.1rem;cursor:pointer;padding:4px 8px;border-radius:8px}
+  .rsvp:checked::after{content:"✓";color:#fff;font-weight:900;font-size:6pt;position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .del{background:none;border:none;color:#d66;font-weight:900;font-size:8pt;cursor:pointer;padding:1pt 3pt;border-radius:3pt}
   .del:hover{background:#ffe9e9}
 
   /* ===== Budget ===== */
-  .budget-wrap{display:grid;grid-template-columns:1fr 260px;gap:20px}
-  @media(max-width:720px){.budget-wrap{grid-template-columns:1fr}}
+  .budget-wrap{display:grid;grid-template-columns:1fr 100pt;gap:6pt}
   .budget-total{
-    background:linear-gradient(135deg,var(--yellow),var(--orange));border-radius:18px;padding:20px;
+    background:linear-gradient(135deg,var(--yellow),var(--orange));border-radius:6pt;padding:6pt;
     text-align:center;color:#fff;height:fit-content;
   }
-  .budget-total .label{font-weight:800;font-size:.95rem;text-transform:uppercase;letter-spacing:.06em;text-shadow:0 1px 0 rgba(0,0,0,.15)}
-  .budget-total .amount{font-family:'Baloo 2',cursive;font-size:2.6rem;font-weight:800;text-shadow:0 3px 0 rgba(0,0,0,.15)}
-  .budget-total .sub{font-weight:700;font-size:.9rem;margin-top:4px;text-shadow:0 1px 0 rgba(0,0,0,.12)}
+  .budget-total .label{font-weight:800;font-size:7pt;text-transform:uppercase;letter-spacing:.06em;text-shadow:0 1pt 0 rgba(0,0,0,.15)}
+  .budget-total .amount{font-family:'Baloo 2',cursive;font-size:16pt;font-weight:800;text-shadow:0 2pt 0 rgba(0,0,0,.15)}
+  .budget-total .sub{font-weight:700;font-size:6.5pt;margin-top:2pt;text-shadow:0 1pt 0 rgba(0,0,0,.12)}
 
   /* ===== Agenda ===== */
-  .agenda{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-  .slot{border-radius:16px;padding:14px 16px;border-left:8px solid;background:#fffdf9;font-weight:700}
-  .slot .time{font-family:'Baloo 2',cursive;font-weight:800;font-size:1.05rem;display:block}
-  .slot .what{color:var(--ink-soft);font-size:.95rem}
+  .agenda{display:grid;grid-template-columns:repeat(6,1fr);gap:3pt}
+  .slot{border-radius:4pt;padding:3pt 5pt;border-left:4pt solid;background:#fffdf9;font-weight:700}
+  .slot .time{font-family:'Baloo 2',cursive;font-weight:800;font-size:8pt;display:block}
+  .slot .what{color:var(--ink-soft);font-size:7pt}
 
   /* ===== Notes ===== */
   textarea{
-    width:100%;min-height:120px;border-radius:16px;border:3px dashed var(--pink);padding:14px;
-    font-family:'Nunito',sans-serif;font-weight:700;font-size:1rem;resize:vertical;outline:none;background:#fffafc;
+    width:100%;min-height:30pt;border-radius:5pt;border:1.5pt dashed var(--pink);padding:4pt;
+    font-family:'Nunito',sans-serif;font-weight:700;font-size:8pt;resize:vertical;outline:none;background:#fffafc;
   }
 
-  /* ===== Print ===== */
-  .print-bar{position:sticky;bottom:0;background:rgba(255,249,240,.95);backdrop-filter:blur(6px);padding:14px 18px;display:flex;gap:12px;justify-content:center;border-top:3px dashed #ead9ef;z-index:5}
+  /* ===== Print bar (screen only) ===== */
+  .print-bar{position:sticky;bottom:0;background:rgba(255,249,240,.95);backdrop-filter:blur(6pt);padding:6pt 10pt;display:flex;gap:6pt;justify-content:center;border-top:1.5pt dashed #ead9ef;z-index:5}
+
+  /* ===== PRINT: single sheet, no margin ===== */
   @media print{
-    body{background:#fff}
-    .print-bar,.guest-tools{display:none}
-    section{box-shadow:none;border:2px solid #ddd;break-inside:avoid}
-    header{background:var(--pink)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    @page{size:letter;margin:0}
+    html,body{background:#fff!important;padding:0;margin:0;font-size:9.5pt;line-height:1.25}
+    .print-bar,.guest-tools,.del{display:none!important}
+
+    header{padding:6pt 8pt 4pt;background:var(--pink)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    header h1{font-size:16pt}
+    header p{font-size:8pt;margin-top:1pt}
+    .badges{margin-top:3pt;gap:4pt}
+    .badge{padding:1pt 5pt;font-size:6.5pt;box-shadow:none;border:1pt solid #ccc}
+
+    main{max-width:none;padding:0;margin:0}
+    section{box-shadow:none;border:1pt solid #bbb;border-radius:4pt;margin-top:4pt;break-inside:avoid;overflow:visible}
+    .sec-head{padding:2pt 6pt;gap:4pt}
+    .sec-head .emoji{font-size:9pt}
+    .sec-head h2{font-size:9pt}
+    .sec-head .count{padding:1pt 4pt;font-size:6.5pt}
+    .sec-body{padding:3pt 6pt 4pt}
+
+    ul.checklist li{padding:1pt 3pt;gap:4pt;margin-bottom:1pt;border-radius:2pt}
+    ul.checklist input[type=checkbox]{width:9pt;height:9pt;min-width:9pt;border-width:1pt;border-radius:2pt;margin-top:1pt}
+    ul.checklist input[type=checkbox]:checked::after{font-size:6pt}
+    ul.checklist label{font-size:7.5pt}
+    .hint{font-size:6pt}
+
+    .themes{grid-template-columns:repeat(5,1fr);gap:3pt}
+    .theme{padding:3pt 2pt;border-radius:4pt;border:1pt dashed #ccc}
+    .theme:hover{transform:none}
+    .theme.picked{border:1pt solid var(--purple);background:var(--purple-soft);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .theme .t-emoji{font-size:9pt;margin-bottom:1pt}
+    .theme .t-name{font-size:7pt}
+    .theme .t-colors{margin-top:1pt;gap:2pt}
+    .theme .dot{width:5pt;height:5pt}
+
+    .countdown-grid{grid-template-columns:repeat(4,1fr);gap:3pt}
+    .count-card{padding:3pt 4pt;border:1pt solid #ddd;border-radius:3pt}
+    .count-card h3{font-size:7.5pt}
+    .count-card li{padding:1pt 0;font-size:6.5pt;gap:3pt}
+    .count-card input[type=checkbox]{width:7pt;height:7pt;min-width:7pt;border-width:1pt;border-radius:1pt}
+    .count-card input[type=checkbox]:checked::after{font-size:5pt}
+
+    table.guests th{padding:1pt 3pt;font-size:6.5pt}
+    table.guests td{padding:1pt 3pt;font-size:7pt}
+    .rsvp{width:7pt;height:7pt;border-width:1pt}
+    .rsvp:checked::after{font-size:5pt}
+
+    .budget-wrap{grid-template-columns:1fr 80pt;gap:4pt}
+    .budget-total{padding:4pt;border-radius:4pt}
+    .budget-total .label{font-size:6pt}
+    .budget-total .amount{font-size:14pt}
+    .budget-total .sub{font-size:5.5pt}
+    #budget-add{display:none}
+
+    .agenda{grid-template-columns:repeat(6,1fr);gap:2pt}
+    .slot{padding:2pt 3pt;border-left-width:3pt;border-radius:2pt}
+    .slot .time{font-size:7pt}
+    .slot .what{font-size:6pt}
+
+    textarea{min-height:24pt;border:1pt dashed var(--pink);border-radius:3pt;padding:3pt;font-size:7pt}
+
+    footer{padding:3pt 0 0;font-size:6pt}
   }
-  footer{text-align:center;padding:30px 18px 10px;color:var(--ink-soft);font-weight:700}
 </style>
 </head>
 <body>
 
 <header>
-  <h1>🎉 My Birthday Party Planning Sheet 🎂</h1>
-  <p>I'm turning <strong>8</strong> — and I'm going to plan it myself!</p>
+  <h1>🎉 My Birthday Party Planner 🎂</h1>
+  <p>Everything you need for a fun and stress-free celebration!</p>
   <div class="badges">
     <span class="badge">🎈 Name: ______________</span>
     <span class="badge">📅 Party date: ______________</span>
@@ -211,7 +263,7 @@
         <div class="theme" data-theme="Mermaids & Ocean"><span class="t-emoji">🧜‍♀️</span><span class="t-name">Ocean</span><span class="t-colors"><span class="dot" style="background:#2ec4b6"></span><span class="dot" style="background:#4d9de0"></span><span class="dot" style="background:#ff6fb5"></span></span></div>
         <div class="theme" data-theme="My own idea!"><span class="t-emoji">💡</span><span class="t-name">My Idea</span><span class="t-colors"><span class="dot" style="background:#ff6fb5"></span><span class="dot" style="background:#ffc93c"></span><span class="dot" style="background:#2ec4b6"></span></span></div>
       </div>
-      <p style="margin-top:14px;font-weight:800;color:var(--ink-soft)">My theme: <span id="theme-out" style="color:var(--purple)">tap a theme above 👆</span></p>
+      <p style="margin-top:4pt;font-weight:800;color:var(--ink-soft)">My theme: <span id="theme-out" style="color:var(--purple)">tap a theme above 👆</span></p>
     </div>
   </section>
 
@@ -301,7 +353,7 @@
         <thead><tr><th style="width:40px"></th><th>Friend's name</th><th style="width:110px">Invited? 📩</th><th style="width:110px">Coming? 🎉</th><th style="width:50px"></th></tr></thead>
         <tbody id="guest-body"></tbody>
       </table>
-      <p style="margin-top:12px;font-weight:800;color:var(--ink-soft)">Tip: ask a grown-up to text the other parents the date, time and place!</p>
+      <p style="margin-top:4pt;font-weight:800;color:var(--ink-soft)">Tip: ask a grown-up to text the other parents the date, time and place!</p>
     </div>
   </section>
 
